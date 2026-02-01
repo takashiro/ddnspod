@@ -2,12 +2,13 @@
   "name": "@karuta/ddnspod",
   "version": "0.0.0",
   "description": "Report your IP address to DNSPod.",
-  "main": "index.js",
+  "type": "module",
+  "main": "bin/index.js",
   "scripts": {
-    "build": "tsc",
-    "debug": "tsc --incremental --sourceMap",
+    "build": "tsc -p src",
+    "debug": "tsc -p src --incremental --sourceMap",
     "test": "npm run lint",
-    "lint": "eslint --ext=ts,js ."
+    "lint": "eslint ."
   },
   "repository": {
     "type": "git",
@@ -26,16 +27,17 @@
   },
   "homepage": "https://github.com/takashiro/cindi",
   "dependencies": {
-    "ip": "^1.1.8",
+    "ip": "^2.0.1",
     "tencentcloud-sdk-nodejs-dnspod": "^4.0.656"
   },
   "devDependencies": {
     "@types/ip": "^1.1.0",
-    "@types/node": "^16.18.39",
-    "@typescript-eslint/eslint-plugin": "^6.7.0",
-    "@typescript-eslint/parser": "^6.7.0",
-    "eslint": "^8.49.0",
-    "eslint-config-airbnb-base": "^15.0.0",
-    "typescript": "^5.1.6"
-  }
+    "@types/node": "^24.10.9",
+    "eslint": "^9.39.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.54.0"
+  },
+  "files": [
+    "bin"
+  ]
 }

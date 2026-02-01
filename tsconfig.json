@@ -1,9 +1,10 @@
 {
     "compilerOptions": {
-        "target": "ES2020",
-        "module": "Node16",
-        "moduleResolution": "Node16",
-        "outDir": "dist",
+        "outDir": "bin",
+        "target": "ES2022",
+        "module": "node20",
+        "moduleResolution": "node16",
+        "allowJs": true,
         "strict": true
     }
 }
